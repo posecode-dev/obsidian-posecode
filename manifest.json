@@ -1,0 +1,10 @@
+{
+  "id": "posecode",
+  "name": "Posecode",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Render posecode code blocks as animated 3D human movement: exercises, stretches, postures, and dance steps.",
+  "author": "Posecode",
+  "authorUrl": "https://www.posecode.org/",
+  "isDesktopOnly": false
+}
